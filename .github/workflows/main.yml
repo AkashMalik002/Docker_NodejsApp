@@ -14,3 +14,6 @@ jobs:
     - name: push image
       run: |
         docker login -u akashmalikdevops -p ${{ secrets.DOCKERHUB_TOKEN }}
+
+        # echo "${{ secrets.DOCKERHUB_TOKEN }}" | docker login -u akashmalikdevops --password-stdin
+        # docker push akashmalikdevops/myimage01:latest
